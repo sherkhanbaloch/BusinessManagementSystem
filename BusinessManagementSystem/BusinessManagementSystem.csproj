@@ -1,0 +1,688 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{347762A1-64EB-4A87-8093-6F86BFF333F0}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BusinessManagementSystem</RootNamespace>
+    <AssemblyName>BusinessManagementSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44334</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ASPSnippets.GoogleAPI">
+      <HintPath>D:\Projects - ASP.Net\Libraries\Sign in with Gmail Account\ASPSnippets.GoogleAPI.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Web, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AccountSetting.aspx" />
+    <Content Include="AddAttendance.aspx" />
+    <Content Include="AddPurchases.aspx" />
+    <Content Include="AddSales.aspx" />
+    <Content Include="AllReports.aspx" />
+    <Content Include="ApplicationSetting.aspx" />
+    <Content Include="BalanceSheet.aspx" />
+    <Content Include="Cashbook.aspx" />
+    <Content Include="Categories.aspx" />
+    <Content Include="Companies.aspx" />
+    <Content Include="ComparativeSalesReport.aspx" />
+    <Content Include="CustomerLedger.aspx" />
+    <Content Include="CustomersBalances.aspx" />
+    <Content Include="Dashboard.aspx" />
+    <Content Include="EmailService.aspx" />
+    <Content Include="ErrorPage.aspx" />
+    <Content Include="ExpiredProducts.aspx" />
+    <Content Include="Login.aspx" />
+    <Content Include="NearExpiry.aspx" />
+    <Content Include="Notifications.aspx" />
+    <Content Include="PaidBalances.aspx" />
+    <Content Include="PaySalary.aspx" />
+    <Content Include="ProductLedger.aspx" />
+    <Content Include="ProductProfitLoss.aspx" />
+    <Content Include="ProductsStock.aspx" />
+    <Content Include="ReceiveBalance.aspx" />
+    <Content Include="RecycleBin.aspx" />
+    <Content Include="SMSService.aspx" />
+    <Content Include="SupplierLedger.aspx" />
+    <Content Include="SuppliersBalances.aspx" />
+    <Content Include="TemplateFiles\assets\css\demo.css" />
+    <Content Include="TemplateFiles\assets\img\avatars\operator.png" />
+    <Content Include="TemplateFiles\assets\img\backgrounds\18.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\1.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\11.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\12.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\13.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\17.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\18.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\19.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\2.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\20.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\3.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\4.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\5.jpg" />
+    <Content Include="TemplateFiles\assets\img\elements\7.jpg" />
+    <Content Include="TemplateFiles\assets\img\favicon\favicon.ico" />
+    <Content Include="TemplateFiles\assets\img\icons\brands\asana.png" />
+    <Content Include="TemplateFiles\assets\img\icons\brands\behance.png" />
+    <Content Include="TemplateFiles\assets\img\icons\brands\dribbble.png" />
+    <Content Include="TemplateFiles\assets\img\icons\brands\facebook.png" />
+    <Content Include="TemplateFiles\assets\img\icons\brands\github.png" />
+    <Content Include="TemplateFiles\assets\img\icons\brands\google.png" />
+    <Content Include="TemplateFiles\assets\img\icons\brands\instagram.png" />
+    <Content Include="TemplateFiles\assets\img\icons\brands\mailchimp.png" />
+    <Content Include="TemplateFiles\assets\img\icons\brands\slack.png" />
+    <Content Include="TemplateFiles\assets\img\icons\brands\twitter.png" />
+    <Content Include="TemplateFiles\assets\img\icons\point-of-sale-icon.png" />
+    <Content Include="TemplateFiles\assets\img\icons\unicons\cc-primary.png" />
+    <Content Include="TemplateFiles\assets\img\icons\unicons\cc-success.png" />
+    <Content Include="TemplateFiles\assets\img\icons\unicons\cc-warning.png" />
+    <Content Include="TemplateFiles\assets\img\icons\unicons\chart-success.png" />
+    <Content Include="TemplateFiles\assets\img\icons\unicons\chart.png" />
+    <Content Include="TemplateFiles\assets\img\icons\unicons\paypal.png" />
+    <Content Include="TemplateFiles\assets\img\icons\unicons\wallet-info.png" />
+    <Content Include="TemplateFiles\assets\img\icons\unicons\wallet.png" />
+    <Content Include="TemplateFiles\assets\img\illustrations\girl-doing-yoga-light.png" />
+    <Content Include="TemplateFiles\assets\img\illustrations\man-with-laptop-light.png" />
+    <Content Include="TemplateFiles\assets\img\illustrations\page-misc-error-light.png" />
+    <Content Include="TemplateFiles\assets\img\layouts\layout-container-light.png" />
+    <Content Include="TemplateFiles\assets\img\layouts\layout-fluid-light.png" />
+    <Content Include="TemplateFiles\assets\img\layouts\layout-without-menu-light.png" />
+    <Content Include="TemplateFiles\assets\img\layouts\layout-without-navbar-light.png" />
+    <Content Include="TemplateFiles\assets\img\point-of-sale.png" />
+    <Content Include="TemplateFiles\assets\js\config.js" />
+    <Content Include="TemplateFiles\assets\js\dashboards-analytics.js" />
+    <Content Include="TemplateFiles\assets\js\extended-ui-perfect-scrollbar.js" />
+    <Content Include="TemplateFiles\assets\js\form-basic-inputs.js" />
+    <Content Include="TemplateFiles\assets\js\main.js" />
+    <Content Include="TemplateFiles\assets\js\pages-account-settings-account.js" />
+    <Content Include="TemplateFiles\assets\js\ui-modals.js" />
+    <Content Include="TemplateFiles\assets\js\ui-popover.js" />
+    <Content Include="TemplateFiles\assets\js\ui-toasts.js" />
+    <Content Include="TemplateFiles\assets\vendor\css\core.css" />
+    <Content Include="TemplateFiles\assets\vendor\css\pages\page-account-settings.css" />
+    <Content Include="TemplateFiles\assets\vendor\css\pages\page-auth.css" />
+    <Content Include="TemplateFiles\assets\vendor\css\pages\page-icons.css" />
+    <Content Include="TemplateFiles\assets\vendor\css\pages\page-misc.css" />
+    <Content Include="TemplateFiles\assets\vendor\css\theme-default.css" />
+    <Content Include="TemplateFiles\assets\vendor\fonts\boxicons.css" />
+    <Content Include="TemplateFiles\assets\vendor\fonts\boxicons\boxicons.svg" />
+    <Content Include="TemplateFiles\assets\vendor\js\bootstrap.js" />
+    <Content Include="TemplateFiles\assets\vendor\js\helpers.js" />
+    <Content Include="TemplateFiles\assets\vendor\js\menu.js" />
+    <Content Include="TemplateFiles\assets\vendor\libs\apex-charts\apex-charts.css" />
+    <Content Include="TemplateFiles\assets\vendor\libs\apex-charts\apexcharts.js" />
+    <Content Include="TemplateFiles\assets\vendor\libs\highlight\highlight-github.css" />
+    <Content Include="TemplateFiles\assets\vendor\libs\highlight\highlight.css" />
+    <Content Include="TemplateFiles\assets\vendor\libs\highlight\highlight.js" />
+    <Content Include="TemplateFiles\assets\vendor\libs\jquery\jquery.js" />
+    <Content Include="TemplateFiles\assets\vendor\libs\masonry\masonry.js" />
+    <Content Include="TemplateFiles\assets\vendor\libs\perfect-scrollbar\perfect-scrollbar.css" />
+    <Content Include="TemplateFiles\assets\vendor\libs\perfect-scrollbar\perfect-scrollbar.js" />
+    <Content Include="TemplateFiles\assets\vendor\libs\popper\popper.js" />
+    <Content Include="TemplateFiles\js\bootstrap.js" />
+    <Content Include="TemplateFiles\js\helpers.js" />
+    <Content Include="TemplateFiles\js\menu.js" />
+    <Content Include="TemplateFiles\js\myJavaScript.js" />
+    <Content Include="TemplateFiles\libs\apex-charts\apexcharts.js" />
+    <Content Include="TemplateFiles\libs\highlight\highlight.js" />
+    <Content Include="TemplateFiles\libs\jquery\jquery.js" />
+    <Content Include="TemplateFiles\libs\masonry\masonry.js" />
+    <Content Include="TemplateFiles\libs\perfect-scrollbar\perfect-scrollbar.js" />
+    <Content Include="TemplateFiles\libs\popper\popper.js" />
+    <Content Include="TemplateFiles\libs\sweetalert2\sweetalert2.all.js" />
+    <Content Include="TemplateFiles\libs\sweetalert2\sweetalert2.all.min.js" />
+    <Content Include="TemplateFiles\libs\sweetalert2\sweetalert2.css" />
+    <Content Include="TemplateFiles\libs\sweetalert2\sweetalert2.js" />
+    <Content Include="TemplateFiles\libs\sweetalert2\sweetalert2.min.css" />
+    <Content Include="TemplateFiles\libs\sweetalert2\sweetalert2.min.js" />
+    <Content Include="TemplateFiles\tasks\build.js" />
+    <Content Include="TemplateFiles\tasks\prod.js" />
+    <Content Include="TrialBalance.aspx" />
+    <Content Include="UnderMaintenance.aspx" />
+    <Content Include="ViewAttendance.aspx" />
+    <Content Include="ViewCustomers.aspx" />
+    <Content Include="ViewEmployees.aspx" />
+    <Content Include="ViewProducts.aspx" />
+    <Content Include="ViewPurchases.aspx" />
+    <Content Include="ViewSalary.aspx" />
+    <Content Include="ViewSales.aspx" />
+    <Content Include="ViewSuppliers.aspx" />
+    <Content Include="ViewUsers.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccountSetting.aspx.cs">
+      <DependentUpon>AccountSetting.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AccountSetting.aspx.designer.cs">
+      <DependentUpon>AccountSetting.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddAttendance.aspx.cs">
+      <DependentUpon>AddAttendance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddAttendance.aspx.designer.cs">
+      <DependentUpon>AddAttendance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddPurchases.aspx.cs">
+      <DependentUpon>AddPurchases.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddPurchases.aspx.designer.cs">
+      <DependentUpon>AddPurchases.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddSales.aspx.cs">
+      <DependentUpon>AddSales.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddSales.aspx.designer.cs">
+      <DependentUpon>AddSales.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AllReports.aspx.cs">
+      <DependentUpon>AllReports.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AllReports.aspx.designer.cs">
+      <DependentUpon>AllReports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ApplicationSetting.aspx.cs">
+      <DependentUpon>ApplicationSetting.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ApplicationSetting.aspx.designer.cs">
+      <DependentUpon>ApplicationSetting.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BalanceSheet.aspx.cs">
+      <DependentUpon>BalanceSheet.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BalanceSheet.aspx.designer.cs">
+      <DependentUpon>BalanceSheet.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Cashbook.aspx.cs">
+      <DependentUpon>Cashbook.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cashbook.aspx.designer.cs">
+      <DependentUpon>Cashbook.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Categories.aspx.cs">
+      <DependentUpon>Categories.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Categories.aspx.designer.cs">
+      <DependentUpon>Categories.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Companies.aspx.cs">
+      <DependentUpon>Companies.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Companies.aspx.designer.cs">
+      <DependentUpon>Companies.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ComparativeSalesReport.aspx.cs">
+      <DependentUpon>ComparativeSalesReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ComparativeSalesReport.aspx.designer.cs">
+      <DependentUpon>ComparativeSalesReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerLedger.aspx.cs">
+      <DependentUpon>CustomerLedger.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerLedger.aspx.designer.cs">
+      <DependentUpon>CustomerLedger.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomersBalances.aspx.cs">
+      <DependentUpon>CustomersBalances.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomersBalances.aspx.designer.cs">
+      <DependentUpon>CustomersBalances.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard.aspx.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Dashboard.aspx.designer.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard.Master.cs">
+      <DependentUpon>Dashboard.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Dashboard.Master.designer.cs">
+      <DependentUpon>Dashboard.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Datasets\dsSaleInvoice.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsSaleInvoice.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="EmailService.aspx.cs">
+      <DependentUpon>EmailService.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EmailService.aspx.designer.cs">
+      <DependentUpon>EmailService.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ErrorPage.aspx.cs">
+      <DependentUpon>ErrorPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ErrorPage.aspx.designer.cs">
+      <DependentUpon>ErrorPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExpiredProducts.aspx.cs">
+      <DependentUpon>ExpiredProducts.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExpiredProducts.aspx.designer.cs">
+      <DependentUpon>ExpiredProducts.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MainClass.cs" />
+    <Compile Include="NearExpiry.aspx.cs">
+      <DependentUpon>NearExpiry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NearExpiry.aspx.designer.cs">
+      <DependentUpon>NearExpiry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Notifications.aspx.cs">
+      <DependentUpon>Notifications.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Notifications.aspx.designer.cs">
+      <DependentUpon>Notifications.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PaidBalances.aspx.cs">
+      <DependentUpon>PaidBalances.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaidBalances.aspx.designer.cs">
+      <DependentUpon>PaidBalances.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PaySalary.aspx.cs">
+      <DependentUpon>PaySalary.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaySalary.aspx.designer.cs">
+      <DependentUpon>PaySalary.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProductLedger.aspx.cs">
+      <DependentUpon>ProductLedger.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProductLedger.aspx.designer.cs">
+      <DependentUpon>ProductLedger.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProductProfitLoss.aspx.cs">
+      <DependentUpon>ProductProfitLoss.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProductProfitLoss.aspx.designer.cs">
+      <DependentUpon>ProductProfitLoss.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProductsStock.aspx.cs">
+      <DependentUpon>ProductsStock.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProductsStock.aspx.designer.cs">
+      <DependentUpon>ProductsStock.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReceiveBalance.aspx.cs">
+      <DependentUpon>ReceiveBalance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ReceiveBalance.aspx.designer.cs">
+      <DependentUpon>ReceiveBalance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RecycleBin.aspx.cs">
+      <DependentUpon>RecycleBin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RecycleBin.aspx.designer.cs">
+      <DependentUpon>RecycleBin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\rptCustomerInvoice.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rptCustomerInvoice.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="SMSService.aspx.cs">
+      <DependentUpon>SMSService.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SMSService.aspx.designer.cs">
+      <DependentUpon>SMSService.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierLedger.aspx.cs">
+      <DependentUpon>SupplierLedger.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SupplierLedger.aspx.designer.cs">
+      <DependentUpon>SupplierLedger.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SuppliersBalances.aspx.cs">
+      <DependentUpon>SuppliersBalances.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SuppliersBalances.aspx.designer.cs">
+      <DependentUpon>SuppliersBalances.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TrialBalance.aspx.cs">
+      <DependentUpon>TrialBalance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TrialBalance.aspx.designer.cs">
+      <DependentUpon>TrialBalance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UnderMaintenance.aspx.cs">
+      <DependentUpon>UnderMaintenance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UnderMaintenance.aspx.designer.cs">
+      <DependentUpon>UnderMaintenance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewAttendance.aspx.cs">
+      <DependentUpon>ViewAttendance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewAttendance.aspx.designer.cs">
+      <DependentUpon>ViewAttendance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewCustomers.aspx.cs">
+      <DependentUpon>ViewCustomers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewCustomers.aspx.designer.cs">
+      <DependentUpon>ViewCustomers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewEmployees.aspx.cs">
+      <DependentUpon>ViewEmployees.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewEmployees.aspx.designer.cs">
+      <DependentUpon>ViewEmployees.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewProducts.aspx.cs">
+      <DependentUpon>ViewProducts.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewProducts.aspx.designer.cs">
+      <DependentUpon>ViewProducts.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewPurchases.aspx.cs">
+      <DependentUpon>ViewPurchases.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewPurchases.aspx.designer.cs">
+      <DependentUpon>ViewPurchases.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewSalary.aspx.cs">
+      <DependentUpon>ViewSalary.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewSalary.aspx.designer.cs">
+      <DependentUpon>ViewSalary.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewSales.aspx.cs">
+      <DependentUpon>ViewSales.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewSales.aspx.designer.cs">
+      <DependentUpon>ViewSales.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewSuppliers.aspx.cs">
+      <DependentUpon>ViewSuppliers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewSuppliers.aspx.designer.cs">
+      <DependentUpon>ViewSuppliers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewUsers.aspx.cs">
+      <DependentUpon>ViewUsers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewUsers.aspx.designer.cs">
+      <DependentUpon>ViewUsers.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Dashboard.Master" />
+    <Content Include="Datasets\dsSaleInvoice.xsc">
+      <DependentUpon>dsSaleInvoice.xsd</DependentUpon>
+    </Content>
+    <None Include="Datasets\dsSaleInvoice.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsSaleInvoice.Designer.cs</LastGenOutput>
+    </None>
+    <Content Include="Datasets\dsSaleInvoice.xss">
+      <DependentUpon>dsSaleInvoice.xsd</DependentUpon>
+    </Content>
+    <None Include="packages.config" />
+    <Content Include="TemplateFiles\assets\vendor\fonts\boxicons\boxicons.eot" />
+    <Content Include="TemplateFiles\assets\vendor\fonts\boxicons\boxicons.ttf" />
+    <Content Include="TemplateFiles\assets\vendor\fonts\boxicons\boxicons.woff" />
+    <Content Include="TemplateFiles\assets\vendor\fonts\boxicons\boxicons.woff2" />
+    <Content Include="TemplateFiles\fonts\boxicons.scss" />
+    <Content Include="TemplateFiles\libs\apex-charts\apex-charts.scss" />
+    <Content Include="TemplateFiles\libs\highlight\highlight-github.scss" />
+    <Content Include="TemplateFiles\libs\highlight\highlight.scss" />
+    <Content Include="TemplateFiles\libs\perfect-scrollbar\perfect-scrollbar.scss" />
+    <Content Include="TemplateFiles\scss\core.scss" />
+    <Content Include="TemplateFiles\scss\pages\page-account-settings.scss" />
+    <Content Include="TemplateFiles\scss\pages\page-auth.scss" />
+    <Content Include="TemplateFiles\scss\pages\page-icons.scss" />
+    <Content Include="TemplateFiles\scss\pages\page-misc.scss" />
+    <Content Include="TemplateFiles\scss\theme-default.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\forms\_floating-labels.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\forms\_form-control.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\forms\_form-range.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\forms\_form-select.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\forms\_input-group.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\forms\_labels.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\forms\_validation.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_alert.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_badge.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_buttons.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_caret.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_dropdown.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_forms.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_list-group.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_misc.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_navs.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_pagination.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_progress.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_table-variants.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\mixins\_toasts.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_accordion.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_alert.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_badge.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_breadcrumb.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_button-group.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_buttons.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_card.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_carousel.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_close.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_dropdown.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_forms.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_functions.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_include.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_list-group.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_mixins.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_modal.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_nav.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_navbar.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_offcanvas.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_pagination.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_popover.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_progress.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_reboot.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_root.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_spinners.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_tables.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_toasts.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_tooltip.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_type.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_utilities-ltr.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_utilities.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap-extended\_variables.scss" />
+    <Content Include="TemplateFiles\scss\_bootstrap.scss" />
+    <Content Include="TemplateFiles\scss\_colors.scss" />
+    <Content Include="TemplateFiles\scss\_components.scss" />
+    <Content Include="TemplateFiles\scss\_components\mixins\_app-brand.scss" />
+    <Content Include="TemplateFiles\scss\_components\mixins\_avatar.scss" />
+    <Content Include="TemplateFiles\scss\_components\mixins\_footer.scss" />
+    <Content Include="TemplateFiles\scss\_components\mixins\_menu.scss" />
+    <Content Include="TemplateFiles\scss\_components\mixins\_misc.scss" />
+    <Content Include="TemplateFiles\scss\_components\mixins\_navbar.scss" />
+    <Content Include="TemplateFiles\scss\_components\mixins\_text-divider.scss" />
+    <Content Include="TemplateFiles\scss\_components\_app-brand.scss" />
+    <Content Include="TemplateFiles\scss\_components\_avatar.scss" />
+    <Content Include="TemplateFiles\scss\_components\_base.scss" />
+    <Content Include="TemplateFiles\scss\_components\_common.scss" />
+    <Content Include="TemplateFiles\scss\_components\_footer.scss" />
+    <Content Include="TemplateFiles\scss\_components\_include.scss" />
+    <Content Include="TemplateFiles\scss\_components\_layout.scss" />
+    <Content Include="TemplateFiles\scss\_components\_menu.scss" />
+    <Content Include="TemplateFiles\scss\_components\_mixins.scss" />
+    <Content Include="TemplateFiles\scss\_components\_text-divider.scss" />
+    <Content Include="TemplateFiles\scss\_components\_variables.scss" />
+    <Content Include="TemplateFiles\scss\_custom-variables\_bootstrap-extended.scss" />
+    <Content Include="TemplateFiles\scss\_custom-variables\_components.scss" />
+    <Content Include="TemplateFiles\scss\_custom-variables\_libs.scss" />
+    <Content Include="TemplateFiles\scss\_custom-variables\_pages.scss" />
+    <Content Include="TemplateFiles\scss\_custom-variables\_support.scss" />
+    <Content Include="TemplateFiles\scss\_theme\_common.scss" />
+    <Content Include="TemplateFiles\scss\_theme\_theme.scss" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <EmbeddedResource Include="Reports\rptCustomerInvoice.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptCustomerInvoice.cs</LastGenOutput>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>50924</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44334/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
